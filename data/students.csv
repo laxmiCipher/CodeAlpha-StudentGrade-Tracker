@@ -1,0 +1,8 @@
+# id,name,attendance,Subject1:Score1,Subject2:Score2,...
+STU-0001,Kinara Zuri,77.3,Java:87.9,DSA:85.0,DBMS:90.0,OS:88.5,Networks:86.0
+STU-0002,Lea Jabulani,75.3,Java:89.3,DSA:88.0,DBMS:91.0,OS:89.5,Networks:88.0
+STU-0003,Corny Niang,80.2,Java:79.3,DSA:75.0,DBMS:82.0,OS:78.5,Networks:81.0
+STU-0004,Yao Ming,86.8,Java:82.5,DSA:80.0,DBMS:85.0,OS:83.5,Networks:84.0
+STU-0005,Luka Magic,77.3,Java:73.7,DSA:70.0,DBMS:76.0,OS:72.5,Networks:75.0
+STU-0006,Bianca Shangwe,67.7,Java:63.7,DSA:60.0,DBMS:66.0,OS:62.5,Networks:65.0
+STU-0007,Alpha Kenya,79.9,Java:83.1,DSA:80.0,DBMS:86.0,OS:82.5,Networks:84.0
